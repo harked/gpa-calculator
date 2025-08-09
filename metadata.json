@@ -1,0 +1,5 @@
+{
+  "name": "GPA Calculator",
+  "description": "A simple, sleek, and modern web app to calculate your Grade Point Average (GPA). Add your courses, grades, and credits to instantly see your calculated GPA.",
+  "requestFramePermissions": []
+}
